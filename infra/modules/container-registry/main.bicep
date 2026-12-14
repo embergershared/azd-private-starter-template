@@ -67,5 +67,5 @@ output id string = registry.id
 @description('Resource name.')
 output name string = registry.name
 
-@description('Registry login server, for example cruse2s3dev123.azurecr.io.')
+@description('Registry login server, for example acruse2s3dev123.azurecr.io.')
 output loginServer string = registry.properties.loginServer

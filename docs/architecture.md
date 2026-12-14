@@ -133,7 +133,7 @@ rendered name obeys them.
 | Container Apps environment | `cae-` | Standard segment order; maximum 60 characters; its platform-managed resource group follows the managed resource group rule |
 | Platform-managed resource group | `<resource group name>-managed` | `managedResourceGroupName()`: the owning resource group name plus `-managed`, for every service that creates its own resource group (Container Apps environment infrastructure, AKS node resource group, managed applications, Databricks managed resource group); maximum 90 characters |
 | Container app | `ca-` | Standard segment order; maximum 32 characters, so keep environment names short |
-| Container registry | `cr` | Separators removed; lowercase alphanumeric; environment truncated; three-character hash retained; maximum 50 characters |
+| Container registry | `acr` | Separators removed; lowercase alphanumeric; environment truncated; three-character hash retained; maximum 50 characters |
 | Managed identity | `id-` | Standard order plus workload purpose |
 | Foundry account | `aif-` | Also the custom subdomain, so globally unique: environment truncated; three-character hash retained; maximum 64 characters |
 | Foundry project | `proj-` | Standard segment order; maximum 64 characters |

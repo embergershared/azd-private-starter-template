@@ -6,7 +6,7 @@ Azure Container Registry with admin user and anonymous pull disabled; images are
 |---|---|
 | Kind | `resource` |
 | Profiles | `core`, `private`, `full` |
-| Abbreviation | `cr` |
+| Abbreviation | `acr` |
 | Providers | `Microsoft.ContainerRegistry` |
 | Private endpoints | – |
 | Feature flag | `containerRegistry` |
@@ -34,7 +34,7 @@ Public network access stays enabled: ACR Tasks remote builds need it, and privat
 |---|---|
 | `id` | Contract output |
 | `name` | Contract output |
-| `loginServer` | For example `cruse2s3dev123.azurecr.io` |
+| `loginServer` | For example `acruse2s3dev123.azurecr.io` |
 
 ## Wire-up
 
