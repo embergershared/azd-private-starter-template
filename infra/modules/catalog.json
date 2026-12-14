@@ -92,7 +92,7 @@
       "displayName": "Container Registry",
       "description": "Azure Container Registry with admin user and anonymous pull disabled; images are pulled with managed identity.",
       "kind": "resource",
-      "abbreviation": "cr",
+      "abbreviation": "acr",
       "additionalAbbreviations": [],
       "featureFlag": "containerRegistry",
       "profiles": [

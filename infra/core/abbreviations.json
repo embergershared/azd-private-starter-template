@@ -5,7 +5,7 @@
   "bastion": "bast",
   "containerApp": "ca",
   "containerAppsEnvironment": "cae",
-  "containerRegistry": "cr",
+  "containerRegistry": "acr",
   "keyVault": "kv",
   "linuxVirtualMachine": "vm-lin",
   "logAnalytics": "law",

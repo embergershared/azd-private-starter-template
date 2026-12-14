@@ -230,6 +230,14 @@ Test-Case 'globally unique names keep prefix, location, subscription and hash' {
     }
 }
 
+Test-Case 'the container registry prefix is acr' {
+    # Spelled out on purpose: the prefix is part of the naming contract, and a change replaces the registry.
+    Assert-Equal $abbreviations.containerRegistry 'acr' 'The container registry abbreviation must be acr.'
+    Assert-Equal (Get-GlobalName -Abbreviation $abbreviations.containerRegistry -LocationCode 'use2' `
+            -SubscriptionCode 's3' -EnvironmentName 'dev' -ShortHash '123' -Separator '' -Budget 50) `
+        'acruse2s3dev123' 'Container registry name mismatch.'
+}
+
 Test-Case 'platform-managed resource groups are the owning resource group name plus -managed' {
     $namingBicep = Get-Content -LiteralPath (Get-RepoPath 'infra/core/naming.bicep') -Raw
     Assert-True ($namingBicep -cmatch "func managedResourceGroupName\(resourceGroupName string\) string => '\$\{resourceGroupName\}-managed'") `

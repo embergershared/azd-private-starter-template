@@ -30,6 +30,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   down before they merge, once the deployment identity is set up (#21).
 
 ### Changed
+- Naming: the container registry prefix is `acr` instead of `cr`
+  (`acr<location-code><subscription-code><environment><hash>`). A registry can't be renamed: a
+  deployment made before this change gets a new, empty registry on its next provision. Copy the
+  images across with `az acr import`, then delete the old registry by hand (#50).
 - The history no longer holds the owner's real tenant and subscription IDs: every commit was
   rewritten with fictitious values, so existing clones must clone again
   ([decision 0001](decisions/0001-history-scrub.md), #19).
