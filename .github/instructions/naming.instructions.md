@@ -26,7 +26,7 @@ applyTo: "infra/**,azure.yaml,docs/**/*.md,scripts/**/*.ps1"
   fail closed when either derivation is invalid or unstable.
 - Use the repository naming contract:
   `rg-`, `appins-`, `law-`, `pe-`, `pe-nic-`, `vnet-`, `snet-`, `nsg-`,
-  `bast-`, `vm-win-`, `vm-lin-`, `stacct`, `kv-`, `cae-`, `ca-`, `cr`, `id-`,
+  `bast-`, `vm-win-`, `vm-lin-`, `stacct`, `kv-`, `cae-`, `ca-`, `acr`, `id-`,
   `aif-`, `proj-`, and `map-`. Storage account and container registry names
   must contain only lowercase letters and numbers.
 - Name every platform-managed resource group with
